@@ -1,0 +1,30 @@
+{
+  "_note": "Fictional sample data for the reference receiver. Not real people. Identities are sha256 of lower-cased example.com emails.",
+  "principals": [
+    {"label": "asha", "email": "asha.sample@example.com", "customer_id": "CUST-000123",
+     "systems": [
+       {"system": "contacts", "data_categories": ["name", "email"], "purposes": ["pp_order_fulfilment"], "fields": {"name": "Asha Sample", "delivery_address.city": "Pune"}},
+       {"system": "marketing_prefs", "data_categories": ["email", "purchase_history"], "purposes": ["pp_marketing_sms"], "fields": {"segment": "frequent"}}
+     ]},
+    {"label": "ravi", "email": "ravi.sample@example.com", "customer_id": "CUST-000124",
+     "systems": [
+       {"system": "contacts", "data_categories": ["name", "email"], "purposes": ["pp_order_fulfilment"], "fields": {"name": "Ravi Sample"}},
+       {"system": "delivery_logs", "data_categories": ["email", "delivery_events"], "purposes": ["pp_order_fulfilment"], "fields": {"events": "3"},
+        "retention": {"citation": "DPDP Rules 2025 r.8(3) and r.6(1)(e)", "days": 365}}
+     ]},
+    {"label": "meera", "email": "meera.sample@example.com", "customer_id": "CUST-000125", "held_by_sub_processors": true,
+     "systems": [
+       {"system": "contacts", "data_categories": ["name", "email"], "purposes": ["pp_order_fulfilment"], "fields": {"name": "Meera Sample"}}
+     ]},
+    {"label": "kiran", "email": "kiran.sample@example.com", "customer_id": "CUST-000126",
+     "systems": [
+       {"system": "contacts", "data_categories": ["name", "email"], "purposes": ["pp_order_fulfilment"], "fields": {"name": "Kiran Sample"}},
+       {"system": "sms_queue", "data_categories": ["mobile"], "purposes": ["pp_marketing_sms"], "fields": {"queued": "2"}}
+     ]},
+    {"label": "dev", "email": "dev.sample@example.com", "customer_id": "CUST-000127",
+     "systems": [
+       {"system": "contacts", "data_categories": ["name", "email"], "purposes": ["pp_order_fulfilment"], "fields": {"name": "Dev Sample"}},
+       {"system": "order_history", "data_categories": ["purchase_history"], "purposes": ["pp_order_fulfilment"], "fields": {"orders": "5"}}
+     ]}
+  ]
+}

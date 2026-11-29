@@ -1,0 +1,17 @@
+{
+  "_comment": "Shape only. Replace the placeholder with the sender's real PUBLIC JWK (never a private key). Generate with: python -m opendpdp_receiver.keys generate <kid> --out <private.json>",
+  "parties": {
+    "df:acme-retail.example": {
+      "keys": [
+        {
+          "kty": "OKP",
+          "crv": "Ed25519",
+          "kid": "acme-retail-2027-01",
+          "alg": "EdDSA",
+          "use": "sig",
+          "x": "REPLACE_WITH_BASE64URL_PUBLIC_KEY"
+        }
+      ]
+    }
+  }
+}

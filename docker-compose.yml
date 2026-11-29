@@ -1,0 +1,17 @@
+# Local development only. Generate keys first (see README "Run with Docker").
+services:
+  receiver:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      OPENDPDP_PARTY_ID: dp:reference-receiver.example
+      OPENDPDP_PUBLIC_BASE_URL: http://localhost:8080
+      OPENDPDP_SIGNING_KEY_FILE: /config/receiver.key.json
+      OPENDPDP_TRUSTED_JWKS_FILE: /config/trusted-parties.json
+      OPENDPDP_CALLBACK_ALLOWLIST: "http://host.docker.internal:,http://127.0.0.1:"
+      OPENDPDP_DEV_ENDPOINTS: "1"
+    volumes:
+      - ./config/local:/config:ro
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
